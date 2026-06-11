@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Báo giá thiết kế website khóa học lập trình trẻ em FabLab Bách Khoa – bảng báo giá chuyên nghiệp từ ALPHA FREELANCE">
+<meta name="keywords" content="báo giá website khóa học, thiết kế web lập trình trẻ em, fablab bách khoa, alpha freelance">
+<meta property="og:title" content="Báo Giá Website Khóa Học – FabLab Bách Khoa | ALPHA FREELANCE">
+<meta property="og:description" content="Báo giá chi tiết thiết kế & phát triển website khóa học lập trình dành cho trẻ em. PHP mới nhất, hệ thống quản trị riêng, responsive chuẩn.">
+<meta property="og:url" content="https://fablabbachkhoa.edu.vn/bao-gia-website-khoa-hoc">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>Báo Giá Website Khóa Học – FabLab Bách Khoa | ALPHA FREELANCE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --sky: #D6EAF8;
+    --sky-mid: #A9CCE3;
+    --sky-deep: #2E86C1;
+    --meadow: #D5F5E3;
+    --meadow-mid: #82E0AA;
+    --meadow-deep: #1E8449;
+    --sun: #FEF9E7;
+    --sun-mid: #F9E79F;
+    --sun-deep: #D4AC0D;
+    --earth: #FDFEFE;
+    --text-main: #1A1A2E;
+    --text-soft: #4A5568;
+    --text-muted: #718096;
+    --border: #E2E8F0;
+    --border-soft: #EDF2F7;
+    --white: #FFFFFF;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --radius-xl: 32px;
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: #F0F8FF;
+    color: var(--text-main);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--white);
+    border-bottom: 2px solid var(--border);
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero-banner {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.82);
+  }
+  .hero-banner-placeholder {
+    width: 100%;
+    height: 260px;
+    background: linear-gradient(135deg, #D6EAF8 0%, #A9DFBF 50%, #FAD7A0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+  }
+  .hero-content {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 28px 24px 32px;
+  }
+  .badge-quote {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--sky);
+    color: var(--sky-deep);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 13px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    letter-spacing: 0.3px;
+  }
+  .badge-quote i { font-size: 12px; }
+  h1.title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .hero-sub {
+    color: var(--text-soft);
+    font-size: 14.5px;
+    margin-bottom: 20px;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    color: var(--text-soft);
+  }
+  .meta-item i { color: var(--sky-deep); font-size: 13px; }
+  .meta-item strong { color: var(--text-main); font-weight: 500; }
+
+  /* LAYOUT */
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px 60px;
+  }
+
+  /* SECTION */
+  .section { margin-top: 36px; }
+  .section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .section-title i { color: var(--sky-deep); font-size: 16px; }
+  .section-title .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--meadow-deep);
+    display: inline-block;
+  }
+
+  /* CARD */
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px;
+    margin-bottom: 14px;
+  }
+
+  /* SCOPE TABLE */
+  .scope-table { width: 100%; border-collapse: collapse; }
+  .scope-table th {
+    background: var(--sky);
+    color: var(--sky-deep);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 9px 14px;
+    text-align: left;
+    border-bottom: 2px solid var(--sky-mid);
+  }
+  .scope-table th:last-child { text-align: center; }
+  .scope-table td {
+    padding: 10px 14px;
+    font-size: 13.5px;
+    color: var(--text-soft);
+    border-bottom: 1px solid var(--border-soft);
+    vertical-align: top;
+  }
+  .scope-table td:last-child { text-align: center; }
+  .scope-table tr:last-child td { border-bottom: none; }
+  .scope-table tr:hover td { background: var(--sun); }
+  .check-icon { color: var(--meadow-deep); font-size: 15px; }
+  .scope-table td strong { color: var(--text-main); font-weight: 500; }
+  .tag-page {
+    display: inline-block;
+    background: var(--meadow);
+    color: var(--meadow-deep);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin: 2px 2px 0 0;
+  }
+
+  /* PHASE CARDS */
+  .phase-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .phase-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+    position: relative;
+    overflow: hidden;
+  }
+  .phase-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+  }
+  .phase-card.p1::before { background: var(--sky-deep); }
+  .phase-card.p2::before { background: var(--meadow-deep); }
+  .phase-card.p3::before { background: var(--sun-deep); }
+  .phase-num {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .p1 .phase-num { color: var(--sky-deep); }
+  .p2 .phase-num { color: var(--meadow-deep); }
+  .p3 .phase-num { color: var(--sun-deep); }
+  .phase-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 6px;
+    line-height: 1.35;
+  }
+  .phase-days {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .p1 .phase-days { color: var(--sky-deep); }
+  .p2 .phase-days { color: var(--meadow-deep); }
+  .p3 .phase-days { color: var(--sun-deep); }
+  .phase-days span { font-size: 13px; font-weight: 400; color: var(--text-muted); }
+  .phase-list { list-style: none; padding: 0; }
+  .phase-list li {
+    font-size: 12.5px;
+    color: var(--text-soft);
+    padding: 3px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .phase-list li i { font-size: 12px; margin-top: 3px; flex-shrink: 0; }
+  .p1 .phase-list li i { color: var(--sky-deep); }
+  .p2 .phase-list li i { color: var(--meadow-deep); }
+  .p3 .phase-list li i { color: var(--sun-deep); }
+
+  /* TIMELINE BAR */
+  .timeline-bar {
+    display: flex;
+    align-items: stretch;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin-top: 16px;
+    border: 1px solid var(--border);
+  }
+  .tl-seg {
+    padding: 10px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .tl-seg span { font-size: 11px; font-weight: 400; opacity: 0.85; }
+  .tl-1 { background: var(--sky); color: var(--sky-deep); flex: 2; }
+  .tl-2 { background: var(--meadow); color: var(--meadow-deep); flex: 2; }
+  .tl-3 { background: var(--sun); color: var(--sun-deep); flex: 1; border-left: 1px solid var(--border); }
+
+  /* PRICE SECTION */
+  .price-main {
+    background: var(--sky);
+    border: 2px solid var(--sky-mid);
+    border-radius: var(--radius-xl);
+    padding: 28px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 16px;
+  }
+  .price-label { font-size: 13px; color: var(--sky-deep); font-weight: 500; margin-bottom: 4px; }
+  .price-amount {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--sky-deep);
+    line-height: 1.1;
+    font-family: 'Roboto Mono', monospace;
+  }
+  .price-currency { font-size: 18px; font-weight: 500; margin-left: 4px; }
+  .price-note { font-size: 12.5px; color: var(--text-soft); margin-top: 6px; }
+  .price-includes { list-style: none; }
+  .price-includes li {
+    font-size: 13px;
+    color: var(--text-soft);
+    padding: 4px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .price-includes li i { color: var(--meadow-deep); font-size: 13px; }
+
+  /* TERMS */
+  .terms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .term-item {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .term-icon {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .t-sky { background: var(--sky); color: var(--sky-deep); }
+  .t-meadow { background: var(--meadow); color: var(--meadow-deep); }
+  .t-sun { background: var(--sun-mid); color: #8B6914; }
+  .term-title { font-size: 13px; font-weight: 600; color: var(--text-main); margin-bottom: 3px; }
+  .term-text { font-size: 12.5px; color: var(--text-soft); line-height: 1.5; }
+
+  /* CONTACT FOOTER */
+  .contact-bar {
+    background: var(--text-main);
+    color: #E2E8F0;
+    border-radius: var(--radius-xl);
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 36px;
+  }
+  .contact-bar .name { font-size: 16px; font-weight: 700; color: #FFFFFF; margin-bottom: 4px; }
+  .contact-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
+  .contact-item { display: flex; align-items: center; gap: 7px; font-size: 13px; }
+  .contact-item i { color: var(--sky-mid); font-size: 13px; }
+  .sign-area { text-align: right; }
+  .sign-area .sign-label { font-size: 11px; color: #718096; margin-bottom: 8px; }
+  .sign-stamp {
+    background: var(--sky-deep);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 8px;
+    text-align: center;
+    letter-spacing: 0.3px;
+  }
+  .sign-stamp small { display: block; font-weight: 400; font-size: 10px; opacity: 0.85; }
+
+  /* DECORATIVE DOODLES */
+  .doodle {
+    position: absolute;
+    opacity: 0.12;
+    pointer-events: none;
+    user-select: none;
+    font-size: 80px;
+  }
+  .hero-wrap { position: relative; overflow: hidden; }
+
+  /* FOOTER NOTE */
+  .footer-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* BREADCRUMB */
+  .breadcrumb {
+    font-size: 12px;
+    color: var(--text-muted);
+    padding: 10px 24px;
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .breadcrumb a { color: var(--sky-deep); text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb i { font-size: 10px; }
+
+  /* PRINT */
+  @media print {
+    body { background: #fff; }
+    .hero-banner-placeholder { print-color-adjust: exact; }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 680px) {
+    h1.title { font-size: 22px; }
+    .price-amount { font-size: 32px; }
+    .phase-grid { grid-template-columns: 1fr; }
+    .terms-grid { grid-template-columns: 1fr; }
+    .contact-bar { flex-direction: column; }
+    .sign-area { text-align: left; }
+    .card { padding: 16px; }
+    .price-main { padding: 20px; }
+    .scope-table th, .scope-table td { padding: 8px 10px; font-size: 12.5px; }
+  }
+  @media (max-width: 480px) {
+    .meta-row { gap: 12px; }
+    .meta-item { font-size: 12px; }
+    .hero-content { padding: 20px 16px 24px; }
+    .container { padding: 0 16px 48px; }
+    .tl-seg { font-size: 11px; padding: 8px 8px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<div class="hero-wrap">
+  <div class="hero">
+    <!-- Nếu có file herosection.jpg, thay placeholder bằng: <img src="herosection.jpg" alt="FabLab Hero" class="hero-banner"> -->
+
+    <div class="hero-content">
+      <div class="badge-quote">
+        <i class="fa-solid fa-file-invoice"></i>
+        Mã báo giá: <strong>BG-11062026-FABLAB</strong>
+      </div>
+      <h1 class="title">Báo Giá Thiết Kế & Phát Triển<br>Website Khóa Học Lập Trình Trẻ Em</h1>
+      <p class="hero-sub">Dành cho <strong>FabLab Bách Khoa</strong> – Giải pháp website toàn diện: giới thiệu khóa học, quản trị nội dung, tối ưu SEO & mobile.</p>
+      <div class="meta-row">
+        <div class="meta-item">
+          <i class="fa-regular fa-calendar"></i>
+          <span>Ngày lập: <strong>11/06/2026</strong></span>
+        </div>
+        <div class="meta-item">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <span>Hiệu lực: <strong>30 ngày</strong></span>
+        </div>
+        <div class="meta-item">
+          <i class="fa-solid fa-code"></i>
+          <span>Công nghệ: <strong>PHP 8.3 + Tailwind CSS</strong></span>
+        </div>
+        <div class="meta-item">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <span>Responsive: <strong>Web & Mobile</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- SCOPE OF WORK -->
+  <div class="section">
+    <h2 class="section-title"><i class="fa-solid fa-list-check"></i> Phạm vi công việc</h2>
+    <div class="card" style="padding: 0; overflow: hidden;">
+      <table class="scope-table">
+        <thead>
+          <tr>
+            <th style="width:40%">Hạng mục</th>
+            <th style="width:46%">Trang / Tính năng</th>
+            <th style="width:14%">Bao gồm</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Giao diện & UX</strong><br><span style="font-size:12px;">Phong cách công nghệ, trẻ em · Font Roboto · Icon Font Awesome</span></td>
+            <td>
+              <span class="tag-page">Trang chủ</span>
+              <span class="tag-page">Giới thiệu</span>
+              <span class="tag-page">Lịch khai giảng</span>
+              <span class="tag-page">Tin tức</span>
+              <span class="tag-page">Liên hệ</span>
+            </td>
+            <td><i class="fa-solid fa-circle-check check-icon"></i></td>
+          </tr>
+          <tr>
+            <td><strong>Hệ thống khóa học</strong><br><span style="font-size:12px;">4 danh mục · 18 khóa học chi tiết + Luyện thi THPT</span></td>
+            <td>
+              <span class="tag-page">Lập trình ứng dụng</span>
+              <span class="tag-page">Lập trình thi đấu</span>
+              <span class="tag-page">Lập trình game</span>
+              <span class="tag-page">STEM AI Robotics</span>
+            </td>
+            <td><i class="fa-solid fa-circle-check check-icon"></i></td>
+          </tr>
+          <tr>
+            <td><strong>Tin tức – Sự kiện</strong><br><span style="font-size:12px;">Blog 2 danh mục · Bài viết tự động slug từ tên</span></td>
+            <td>
+              <span class="tag-page">Chương trình hợp tác</span>
+              <span class="tag-page">Hoạt động nội bộ</span>
+              <span class="tag-page">Chi tiết bài viết</span>
+            </td>
+            <td><i class="fa-solid fa-circle-check check-icon"></i></td>
+          </tr>
+          <tr>
+            <td><strong>Hệ thống Admin tự custom</strong><br><span style="font-size:12px;">Quản lý khóa học, bài viết, lịch khai giảng, đăng ký</span></td>
+            <td>
+              <span class="tag-page">Dashboard</span>
+              <span class="tag-page">CRUD khóa học</span>
+              <span class="tag-page">CRUD blog</span>
+              <span class="tag-page">Quản lý HS đăng ký</span>
+            </td>
+            <td><i class="fa-solid fa-circle-check check-icon"></i></td>
+          </tr>
+          <tr>
+            <td><strong>SEO & Kỹ thuật</strong><br><span style="font-size:12px;">URL slug tự động · Breadcrumb · Meta OG · Sitemap</span></td>
+            <td>
+              <span class="tag-page">URL thân thiện</span>
+              <span class="tag-page">Meta tags đầy đủ</span>
+              <span class="tag-page">Icon Zalo ghim</span>
+              <span class="tag-page">Tối ưu tốc độ</span>
+            </td>
+            <td><i class="fa-solid fa-circle-check check-icon"></i></td>
+          </tr>
+          <tr>
+            <td><strong>Chỉnh sửa giao diện không giới hạn</strong><br><span style="font-size:12px;">Sửa design theo yêu cầu đến khi ưng ý (trước khi dev chính thức)</span></td>
+            <td>Demo UI mockup → Duyệt → Phát triển</td>
+            <td><i class="fa-solid fa-circle-check check-icon"></i></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TIMELINE / PHASES -->
+  <div class="section">
+    <h2 class="section-title"><i class="fa-solid fa-timeline"></i> Lộ trình thực hiện – 3 giai đoạn</h2>
+    <p style="font-size:13px; color:var(--text-soft); margin-bottom:16px;">Tổng thời gian hoàn thành: <strong>5–8 ngày làm việc</strong> (chưa tính thời gian demo & chờ duyệt giao diện)</p>
+
+    <div class="phase-grid">
+      <div class="phase-card p1">
+        <div class="phase-num">Giai đoạn 1</div>
+        <div class="phase-title">Thiết kế & Demo giao diện</div>
+        <div class="phase-days">2–3 <span>ngày</span></div>
+        <ul class="phase-list">
+          <li><i class="fa-solid fa-circle-dot"></i> Wireframe & mockup toàn trang</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Thiết kế UI phong cách trẻ em / công nghệ</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Responsive mobile prototype</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Duyệt giao diện với khách hàng</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Chỉnh sửa không giới hạn đến khi ưng</li>
+        </ul>
+      </div>
+      <div class="phase-card p2">
+        <div class="phase-num">Giai đoạn 2</div>
+        <div class="phase-title">Phát triển Frontend & Backend</div>
+        <div class="phase-days">3–4 <span>ngày</span></div>
+        <ul class="phase-list">
+          <li><i class="fa-solid fa-circle-dot"></i> Code HTML + Tailwind CSS toàn bộ trang</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Phát triển PHP 8.3 backend</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Hệ thống routing URL slug tự động</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Tích hợp SEO, meta OG, breadcrumb</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Icon Zalo ghim góc phải</li>
+        </ul>
+      </div>
+      <div class="phase-card p3">
+        <div class="phase-num">Giai đoạn 3</div>
+        <div class="phase-title">Admin CMS & Bàn giao</div>
+        <div class="phase-days">1–2 <span>ngày</span></div>
+        <ul class="phase-list">
+          <li><i class="fa-solid fa-circle-dot"></i> Xây dựng admin dashboard tự custom</li>
+          <li><i class="fa-solid fa-circle-dot"></i> CRUD khóa học, blog, lịch khai giảng</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Kiểm thử & fix bug</li>
+          <li><i class="fa-solid fa-circle-dot"></i> Bàn giao source code + hướng dẫn sử dụng</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-bar">
+      <div class="tl-seg tl-1">
+        <strong>Giai đoạn 1</strong>
+        <span>2–3 ngày · Thiết kế & demo</span>
+      </div>
+      <div class="tl-seg tl-2">
+        <strong>Giai đoạn 2</strong>
+        <span>3–4 ngày · Dev Frontend + Backend</span>
+      </div>
+      <div class="tl-seg tl-3">
+        <strong>Giai đoạn 3</strong>
+        <span>1–2 ngày · Admin & bàn giao</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICING -->
+  <div class="section">
+    <h2 class="section-title"><i class="fa-solid fa-tags"></i> Tổng hợp báo giá</h2>
+
+    <div class="price-main">
+      <div>
+        <div class="price-label">Tổng chi phí trọn gói</div>
+        <div class="price-amount">7.499.000<span class="price-currency">₫</span></div>
+        <div class="price-note"><i class="fa-solid fa-shield-halved"></i> Đã bao gồm: thiết kế UI/UX · phát triển PHP · admin CMS · chỉnh sửa không giới hạn</div>
+      </div>
+      <ul class="price-includes">
+        <li><i class="fa-solid fa-circle-check"></i> Thiết kế giao diện không giới hạn sửa</li>
+        <li><i class="fa-solid fa-circle-check"></i> Code PHP 8.3 + Tailwind CSS</li>
+        <li><i class="fa-solid fa-circle-check"></i> Hệ thống admin riêng (tự custom)</li>
+        <li><i class="fa-solid fa-circle-check"></i> SEO on-page + Meta OG đầy đủ</li>
+        <li><i class="fa-solid fa-circle-check"></i> Responsive chuẩn web & mobile</li>
+        <li><i class="fa-solid fa-circle-check"></i> Bàn giao source code + hướng dẫn</li>
+      </ul>
+    </div>
+
+    <!-- Payment terms -->
+    <div class="terms-grid">
+      <div class="term-item">
+        <div class="term-icon t-sky"><i class="fa-solid fa-handshake"></i></div>
+        <div>
+          <div class="term-title">Đặt cọc khởi động</div>
+          <div class="term-text">50% khi ký hợp đồng – khởi động ngay thiết kế UI & wireframe</div>
+        </div>
+      </div>
+      <div class="term-item">
+        <div class="term-icon t-meadow"><i class="fa-solid fa-flag-checkered"></i></div>
+        <div>
+          <div class="term-title">Thanh toán hoàn tất</div>
+          <div class="term-text">50% còn lại khi bàn giao source code & đăng web lên hosting</div>
+        </div>
+      </div>
+      <div class="term-item">
+        <div class="term-icon t-sun"><i class="fa-solid fa-wrench"></i></div>
+        <div>
+          <div class="term-title">Bảo hành sau bàn giao</div>
+          <div class="term-text">30 ngày bảo hành miễn phí lỗi kỹ thuật phát sinh từ code</div>
+        </div>
+      </div>
+      <div class="term-item">
+        <div class="term-icon t-sky"><i class="fa-solid fa-infinity"></i></div>
+        <div>
+          <div class="term-title">Chỉnh sửa giao diện</div>
+          <div class="term-text">Không giới hạn lần chỉnh sửa design trong giai đoạn demo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT / SIGNATURE -->
+  <div class="contact-bar">
+    <div>
+      <div class="name"><i class="fa-solid fa-robot" style="color:#60A5FA; margin-right:8px;"></i>ALPHA FREELANCE</div>
+      <div style="font-size:13px; color:#94A3B8; margin-bottom:8px;">Leader dự án chịu trách nhiệm trực tiếp</div>
+      <div class="contact-row">
+        <div class="contact-item">
+          <i class="fa-solid fa-user"></i>
+          <span>Mạnh Tường</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>0703 098 380</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>manhtuong.tech@gmail.com</span>
+        </div>
+      </div>
+    </div>
+    <div class="sign-area">
+      <div class="sign-label">Đại diện ALPHA FREELANCE</div>
+      <div class="sign-stamp">
+        Mạnh Tường
+        <small>BG-11062026-FABLAB</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    Báo giá có hiệu lực 30 ngày kể từ ngày lập · Mọi thay đổi phạm vi cần được xác nhận bằng văn bản<br>
+    Website: <a href="https://admintuong.vercel.app" style="color:var(--sky-deep)">admintuong.vercel.app</a>
+  </div>
+
+</div>
+
+</body>
+</html>
